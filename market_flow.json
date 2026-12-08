@@ -1,5 +1,5 @@
 ﻿{
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "scores": {
     "KOSPI_foreign": 0.0,
     "KOSPI_institution": 0.0,
@@ -42,17 +42,8 @@
     "status": "normal",
     "rows": []
   },
-  "updated_at": "2026-12-08T08:52:05.948333+09:00",
+  "updated_at": "2026-12-09T06:56:57.329543+09:00",
   "history": [
-    {
-      "date": "2026-11-05",
-      "scores": {
-        "KOSPI_foreign": 0.6086,
-        "KOSPI_institution": 0.6086,
-        "KOSDAQ_foreign": 0.6007,
-        "KOSDAQ_institution": 0.5636
-      }
-    },
     {
       "date": "2026-11-06",
       "scores": {
@@ -217,6 +208,15 @@
     },
     {
       "date": "2026-12-08",
+      "scores": {
+        "KOSPI_foreign": 0.0,
+        "KOSPI_institution": 0.0,
+        "KOSDAQ_foreign": 0.0,
+        "KOSDAQ_institution": 0.0
+      }
+    },
+    {
+      "date": "2026-12-09",
       "scores": {
         "KOSPI_foreign": 0.0,
         "KOSPI_institution": 0.0,
